@@ -1,0 +1,21 @@
+{
+  "name": "yt-downloader",
+  "version": "1.0.0",
+  "description": "YouTube Downloader & Cutter - Download and cut YouTube videos",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "keywords": ["youtube", "downloader", "cutter", "video"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "fluent-ffmpeg": "^2.1.3",
+    "node-cron": "^4.2.1",
+    "uuid": "^13.0.0"
+  }
+}
